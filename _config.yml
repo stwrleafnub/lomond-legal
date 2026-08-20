@@ -1,0 +1,5 @@
+# GitHub Pages config — Lomond Co LLC legal & support pages.
+# Publishes the repo root to https://stwrleafnub.github.io/lomond-legal/
+title: Vice Guide — Support
+description: Support, privacy policy, and terms for Vice Guide, published by Lomond Co LLC.
+theme: jekyll-theme-minimal
