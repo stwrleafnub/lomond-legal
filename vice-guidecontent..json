@@ -1,0 +1,294 @@
+{
+  "news": [
+    {
+      "id": "n10",
+      "date": "2026-11-23",
+      "title": "First patch fixes missing story calls",
+      "summary": "Update 1.002.002 (about 600 MB on PS5, up to 1.6 GB on Xbox) fixes phone calls that never arrived and blocked missions, failed autosaves, weather that stopped changing, a Wanted Level that wouldn't clear, and crashes. Some players say one story softlock remains.",
+      "url": "https://www.vice.com/en/article/gta-6-patch-notes-update-phone-call-fix/",
+      "tag": "official"
+    },
+    {
+      "id": "n9",
+      "date": "2026-11-22",
+      "title": "Cheats are in — but you earn them",
+      "summary": "GTA VI has 61 cheats. They unlock after the story, each through its own challenge, and they block saving and trophies while active. Every confirmed code and unlock requirement is in Guide → Cheats.",
+      "tag": "news"
+    },
+    {
+      "id": "n8",
+      "date": "2026-11-20",
+      "title": "No GTA 6 Online yet — and no date",
+      "summary": "GTA VI launched single-player only. Rockstar hasn't announced an online mode. Twitch's CEO has said multiplayer is expected in 2027. Our Crew board opens when it does.",
+      "url": "https://www.gtabase.com/articles/gta-6/when-is-gta-6-online-coming-out",
+      "tag": "rumor"
+    },
+    {
+      "id": "n7",
+      "date": "2026-11-19",
+      "title": "GTA VI is out",
+      "summary": "Grand Theft Auto VI is available now on PS5 and Xbox Series X|S, unlocking at midnight local time in each region. Analyst Sensor Tower estimates about 17 million copies sold by launch — Rockstar hasn't shared official numbers.",
+      "url": "https://www.ggrecon.com/articles/gta-6-17-million-sales-sensor-tower/",
+      "tag": "news"
+    },
+    {
+      "id": "n6",
+      "date": "2026-11-18",
+      "title": "Reviews: 99 on Metacritic",
+      "summary": "More than 150 critics published reviews the day before launch, and the praise was near-universal — a 99 Metacritic score, tied for the highest ever. The relationship between Jason and Lucia got special praise.",
+      "url": "https://www.cnn.com/2026/11/18/media/gta-vi-grand-theft-auto-reviews-critics",
+      "tag": "news"
+    },
+    {
+      "id": "n5",
+      "date": "2026-11-18",
+      "title": "No PC date",
+      "summary": "The launch is console-only and Rockstar hasn't announced a PC version. One report says Rockstar is aiming for early 2027 — unconfirmed.",
+      "url": "https://www.vice.com/en/article/gta-6-pc-online-release-date/",
+      "tag": "rumor"
+    },
+    {
+      "id": "n1",
+      "date": "2025-11-06",
+      "title": "GTA VI delayed to November 19, 2026",
+      "summary": "Rockstar confirmed the new launch date of Thursday, November 19, 2026, apologizing for the extra wait and citing the polish the game needs.",
+      "url": "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026",
+      "tag": "official"
+    }
+  ],
+  "trailers": [
+    {
+      "id": "t1",
+      "title": "Trailer 1 — Welcome to Leonida",
+      "released": "2023-12-05",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+      "breakdown": [
+        "First official look at Lucia and Jason, the series' first playable female protagonist in the modern era and her partner.",
+        "Set in the state of Leonida — Rockstar's take on Florida — with Vice City as the centerpiece.",
+        "Heavy emphasis on in-world social media: livestreams, viral clips, and influencer culture appear throughout.",
+        "Tone: modern-day Bonnie & Clyde. Lucia is shown in prison garb early, suggesting the story starts around her release.",
+        "Broke YouTube records for a game trailer within 24 hours of posting."
+      ]
+    },
+    {
+      "id": "t2",
+      "title": "Trailer 2 — Jason & Lucia",
+      "released": "2025-05-02",
+      "youtubeUrl": "https://www.rockstargames.com/VI",
+      "breakdown": [
+        "Deeper look at Jason and Lucia's relationship and criminal partnership.",
+        "More of Leonida beyond Vice City: swamps, keys, and small-town Gulf-coast areas.",
+        "Showcases day/night cycle, weather, and dense crowds — the world sim is a generational step up.",
+        "Released the same day Rockstar announced the move to a 2026 date, softening the delay news."
+      ]
+    }
+  ],
+  "wiki": [
+    {
+      "id": "s1",
+      "category": "Start Here",
+      "title": "GTA VI is out — the basics",
+      "body": "Grand Theft Auto VI launched November 19, 2026 on PlayStation 5 and Xbox Series X|S. It is single-player only at launch. There is no PC version yet and no announced date for one. Critics scored it a 99 on Metacritic, tied for the highest ever."
+    },
+    {
+      "id": "s2",
+      "category": "Start Here",
+      "title": "Focus Mode: use it everywhere",
+      "body": "Click both sticks (L3 + R3 / LS + RS) to turn on Focus. In a gunfight it slows time for aiming. Outside combat it lasts as long as you like and highlights enemies in red, police in blue and cash in green, even through walls. Sweep every new room with it.\n\nYour Focus bar grows through calm activities: fishing, pool, basketball, meditation, even petting dogs and cats."
+    },
+    {
+      "id": "s3",
+      "category": "Start Here",
+      "title": "The three core stats",
+      "body": "Health, Stamina and Focus. Lifting weights raises Health, running/biking/kayaking raises Stamina, and mindful activities raise Focus. Activities that train a stat show an icon: pink heart (Health), blue lightning (Stamina), purple eye (Focus). Eating and drinking before a hard job gives a temporary boost."
+    },
+    {
+      "id": "s4",
+      "category": "Start Here",
+      "title": "WAiNK: scan before you steal",
+      "body": "Hold D-pad Up to open the WAiNK app. Point it at a car to see its alarm/tracker security, what it sells for and what it costs to register. WAiNK is also how you scan landmarks, vehicles and animals for the completion tracker."
+    },
+    {
+      "id": "s5",
+      "category": "Start Here",
+      "title": "Wanted stars vs. Heat",
+      "body": "Stars are the active chase. Heat is what police already know about you: your face, outfit, car, visible weapon, CCTV footage and your partner. Escaping a chase does not clear Heat. Change clothes, ditch the car and holster the gun, or you will be recognized again in that area.\n\nCameras matter: footage stored in the cloud cannot be destroyed."
+    },
+    {
+      "id": "s6",
+      "category": "Start Here",
+      "title": "Criminal Profile — one level is permanent",
+      "body": "Jason and Lucia each have a separate Criminal Profile that tracks how violent you play. The levels run Professional, Hardened, Violent, Psycho and Irredeemable. Professional and Hardened boost Focus; Violent and Psycho let headshots refill Focus. Irredeemable can never be undone, so don't drift into it by accident. Threatening people doesn't count against you; needless killing does."
+    },
+    {
+      "id": "s7",
+      "category": "Start Here",
+      "title": "Save habits that protect you",
+      "body": "There are 15 manual save slots plus one autosave, and story missions can't be replayed. Keep a separate manual save before every chapter ending, and never overwrite it. Doors: white doors can be entered, red doors are alarmed."
+    },
+    {
+      "id": "s8",
+      "category": "Start Here",
+      "title": "Patch 1.002.002 (Nov 23)",
+      "body": "Rockstar's first post-launch patch fixed story phone calls that never arrived (which blocked progress), failed autosaves, weather that stopped changing, a Wanted Level that wouldn't clear, and crashes. If you're stuck waiting for a call, update first. Some players report a separate story softlock still isn't fixed."
+    },
+    {
+      "id": "m1",
+      "category": "Story",
+      "title": "Chapters & mission count",
+      "body": "The story has 91 required missions across five chapters:\n\n1. Just Like Paradise — 22 (Leonida Keys)\n2. Paradise Lost — 11 (Port Gellhorn)\n3. Tits Ass Drug Money — 26 (Vice City)\n4. Vice City, Baby — 25 (Vice City)\n5. Top of the World, Ma — 7\n\nOptional side missions sit on top of these. One reviewer reached the finale about 90 hours in."
+    },
+    {
+      "id": "m2",
+      "category": "Story",
+      "title": "Points of no return (spoiler-free)",
+      "body": "Chapter 1: Tourist Trap ends the chapter and you lose Jason's Key Lento house for good. It chains straight into the next two missions, so finish house errands first.\n\nChapter 2: Checking Out ends the chapter and the Starlet Motel stops being home. It needs every other Chapter 2 main mission done and at least $15,000.\n\nBefore the finale the game asks if you want to go ahead. You can say no and keep playing."
+    },
+    {
+      "id": "m3",
+      "category": "Story",
+      "title": "What's actually missable",
+      "body": "Almost nothing. No 100% Completion requirement is missable — collectibles, activities, robberies and fences all stay open after the credits, and at most one trophy is at risk.\n\nThings that can be lost: Shirley's Chapter 1 errands and Lucia's early meditation at Jason's house."
+    },
+    {
+      "id": "m4",
+      "category": "Story",
+      "title": "Money gates the story",
+      "body": "Some story missions won't start until you have enough cash. If progress stalls, it's usually money, not a bug. See the Money tab for the fastest ways to clear a cash gate."
+    },
+    {
+      "id": "money1",
+      "category": "Money",
+      "title": "How money works",
+      "body": "Three kinds:\n\n• Bank money (BuckMe account) — safe.\n• Pocket cash — capped at $20,000 per character, lost if you're wasted or busted. Deposit at an ATM before risky jobs.\n• Stash-bag loot — stolen goods you must sell at a fence first. Bags in your trunk can be lost if you don't escape the police."
+    },
+    {
+      "id": "money2",
+      "category": "Money",
+      "title": "Best ways to make money, early to late",
+      "body": "1. Stick Ups — convenience stores, fast food, liquor stores. Available from the start; a couple thousand at most. 50 on the map.\n2. Smash 'N' Grabs — jewelers and pawn shops; always hit the back-room safe too. 34 on the map. Hover the target on the map to see the estimated take.\n3. Stolen cars — scan with WAiNK first; selling trackered cars at Pay 'n' Spray unlocks through the story.\n4. Gang Operations — hideouts with cash and drugs; 39 to find.\n5. Payday Loans (7) and Bank Jobs (22) — from Chapter 3.\n6. Vaults — 8 major banks, late game, biggest scores.\nSide income: hunting pays; fishing mostly doesn't. Treasure diving with Kenton pays out."
+    },
+    {
+      "id": "money3",
+      "category": "Money",
+      "title": "Garages you can buy",
+      "body": "Eight garages, cheapest first: Mitchell Auto Center ($4,000), Persistence Road (~$7,600–9,500), 7th Avenue ($12,000), Store 'N' Bolt ($16,800), Wyatt Motors ($21,600), Vela Rota Drive (~$24,000–30,000), Bonita Court ($34,000), Atlantic Court ($40,000). Owning all eight earns the Little Boxes trophy but isn't needed for 100%. The Vice City Real Estate app unlocks after the Chapter 2 mission Daily Driver."
+    },
+    {
+      "id": "money4",
+      "category": "Money",
+      "title": "Don't count on the money cheat",
+      "body": "The $250,000 cheat only unlocks after you finish the story, and you can't save while a cheat is active — so the money doesn't stick."
+    },
+    {
+      "id": "c1",
+      "category": "Cheats",
+      "title": "How cheats work in GTA VI",
+      "body": "There are 61 cheats, and they're earned, not free: they unlock after you finish the main story, each through its own challenge. Four unlock the moment the credits roll: $250,000, Unlimited Focus, Attack Force and Cycle Weather.\n\nTo enter one, open the phone (D-pad Up), hold L1 + R1 (LB + RB) and input the code. Once a cheat is unlocked, the game shows its code to you.\n\nWhile any cheat is on — even a screen filter — you can't save and trophies/achievements are blocked. Save first, then reload that save to get them back."
+    },
+    {
+      "id": "c2",
+      "category": "Cheats",
+      "title": "Confirmed codes (player & combat)",
+      "body": "Codes below are confirmed by multiple guides. ↑↓←→ = D-pad.\n\n$250,000 — ↑ → ↓ ← ↑ ← ↓ →\nUnlock: finish the story\n\nUnlimited Focus — ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →\nUnlock: finish the story\n\nBody Armor — ↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓\nUnlock: complete 100 workouts\n\nRaise Heat Level — ← ↓ → ↓ ↑ ↓ ↑\nUnlock: lose a 3-star Wanted Level 25 times\n\nRaise Wanted Level — ← ↓ → ↓ ↑ → ↑\nUnlock: lose a 3-star Wanted Level 50 times\n\nMax Ammo — ↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←\nUnlock: 25 bronze-or-better shooting range medals\n\nInfinite Ammo — ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓\nUnlock: 25 silver-or-better medals\n\nNo Reload — ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑\nUnlock: 25 gold medals"
+    },
+    {
+      "id": "c3",
+      "category": "Cheats",
+      "title": "Confirmed codes (world & filters)",
+      "body": "Cycle Weather — ↓ → ↑ ↓ → ↑ →\nUnlock: finish the story\n\nCataclysm (smoke-filled world) — ↓ ↓ ↑ → → ↑ ← ← → →\nUnlock: discover Martha's Vamos in the Progress menu\n\nDollhouse (vivid filter) — ↓ ↓ ↑ → → ↑ ← ← ↓ →\nUnlock: spend 8 hours with your partner\n\nAttack Force (hits launch targets) unlocks when you finish the story, but guides disagree on its code — use the one your game shows you."
+    },
+    {
+      "id": "c4",
+      "category": "Cheats",
+      "title": "Unlock list: player & combat",
+      "body": "Drunk — spend $2,500 on alcohol\nNo Fall Damage — survive 20 falls from 40 ft\nParachute — 50 skydives/BASE jumps from 300 ft+\nRepair Vehicle — 1st place in 10 races (Gellhorn, Thrillbilly, Boone)\nUnlimited Nitrous — 50 stunt jumps\nAll Explosive Weapons — throw 100 grenades\nIncendiary Ammo — burn 100 enemies\nExploding Bottles — throw 100 Molotovs\nExplosive Shotgun — 100 enemies hit with explosive damage\nHauners H-AT — blow up 100 vehicles\nExploding Balls — 20 enemies hit with explosive damage\nVehicle Force — kill 25 enemies with a vehicle"
+    },
+    {
+      "id": "c5",
+      "category": "Cheats",
+      "title": "Unlock list: spawn vehicles",
+      "body": "Most vehicle cheats come from the challenge categories — 5 challenges in a category unlocks one, finishing the category unlocks another:\n\nCombat: Speeder 700 GT (5) · Bravado Banshee (all)\nFitness: Tuff BMX (5) · '65 Vapid Dominator (all)\nShopping: Maibatsu Boomazoom (5) · Truffade Thrax (all)\nExploration: Nagasaki Sea Sparrow (5) · Nagasaki Carbon RS (all)\nVehicle: Lapwing Mallard (5) · Progen Emerus (all)\nSurvival: Airboat 09 (5) · Hauners Rhino Tank (all)\nSports: Vapid Stanier G2 Taxi (5) · Brimstone Golfer (all)\nCriminal: Maibatsu Sanchez (5) · Western Zombie Bobber (all)\nEvery challenge: Hauners P-996 Lazer\n\nOthers: Inflatable Flamingo — destroy 50 cocaine flamingos. Interstate Ambulance, MTL Pumper, HVY Bulldozer — discover them in the Progress menu."
+    },
+    {
+      "id": "c6",
+      "category": "Cheats",
+      "title": "Unlock list: time, weather & filters",
+      "body": "Move Time Forward — find 10 collectible watches\nPause Time of Day — find 20 watches\nGolden Hour — 4 hours holding hands with your partner\nPowdered Sugar — scan all space debris with WAiNK\nPinhole — clear 25 gang operations with your partner\nNeon Jungle — find all 16 Girlypop Vehicles\nYesteryear — discover the Ridgway\nVideotape — 50 activities with your partner\nDark Mirror — make $500,000 selling vehicles\nMigraine — survive 6 minutes at 6 stars\nBubblegum — all 24 Vice City Flamingos cards\nFast Forward — 50 meditations\nFisheye — catch 100 fish\nFaded Glory — rob 50 stores with your partner\nPixel Art — make $250,000 selling collectibles\nHellscape — steal 100 cop vehicles"
+    },
+    {
+      "id": "k1",
+      "category": "100%",
+      "title": "Collectibles at a glance",
+      "body": "Total → needed for 100%:\n\nCocaine Flamingos: 125 → 100\nTrading cards: 18 sets (480 cards) → 15 sets\nUnderwater salvage: 33 → all 33\nKenton's treasure sets: 7 → 5\nMagazines, books & comics: 34 → 30\nStyles (34 watches + 45 tattoos): 79 → 70\nWAiNK scan spots: 100+ → 100\nUnique playlists: 2 → 2\n\nDiscoveries:\nVehicle models scanned: 277 → 200\nWeapons found → 50\nAnimals studied: 255 → 100"
+    },
+    {
+      "id": "k2",
+      "category": "100%",
+      "title": "Activities & crimes for 100%",
+      "body": "Optional quests: 100\nGang Operations: 39\nStick Ups: 50\nSmash 'N' Grabs: 34\nBank Jobs: 22 (from Chapter 3)\nPayday Loans: 7 (from Chapter 3)\nVaults: 8 (late game)\n\nSales targets: $100,000 drugs, $100,000 jewelry, $250,000 marked bills, $200,000 vehicles."
+    },
+    {
+      "id": "k3",
+      "category": "100%",
+      "title": "Trophies & the Platinum",
+      "body": "55 trophies/achievements: 1 Platinum, 2 Gold, 6 Silver, 46 Bronze (1,000 Gamerscore on Xbox, with a Mythic achievement instead of a Platinum). 28 are hidden.\n\nThe Platinum, Vice Got a Price, needs 100% completion. There are no online trophies — it's fully single-player. Budget around 200 hours. Remember cheats block trophies while active."
+    },
+    {
+      "id": "k4",
+      "category": "100%",
+      "title": "Trading cards: how sets work",
+      "body": "Cards turn up all over Leonida — in houses, garages, motels, gyms, stores and phone boxes, sometimes on rooftops or behind alarmed doors. They come in sets (the Vice City Flamingos set has 24 cards) and in grades like bronze and silver, and they can be sold. Completing a set can unlock rewards, including a cheat. Use Focus inside buildings: cards are easy to walk past."
+    },
+    {
+      "id": "r1",
+      "category": "Characters",
+      "title": "Jason Duval & Lucia Caminos",
+      "body": "The two playable leads. Lucia starts the story fresh out of prison; Jason lives in the Keys doing jobs for his landlord. Their relationship is the heart of the game, and many activities and unlocks are tied to doing things together as a couple. You play mostly as Jason in Chapter 1; Lucia opens up fully from Chapter 2."
+    },
+    {
+      "id": "r2",
+      "category": "Characters",
+      "title": "The supporting cast",
+      "body": "Cal Hampton — Jason's paranoid buddy, always listening in on Coast Guard radio.\nBrian Heder — Jason's landlord and an old-school smuggler who has others do the dirty work.\nBoobie Ike — Vice City businessman with legit and not-so-legit interests.\nDre'Quan Priest — music mogul.\nReal Dimez (Bae-Luxe & Roxy) — rap duo and social media stars.\nRaul Bautista — veteran bank robber.\n\nThe game credits 202 character roles in total."
+    },
+    {
+      "id": "l1",
+      "category": "Leonida",
+      "title": "The six regions",
+      "body": "Vice City — the Miami-inspired city: beaches, nightlife, port, downtown.\nLeonida Keys — island chain to the south; where the story starts.\nGrassrivers — mangrove wetlands full of alligators.\nPort Gellhorn — a faded resort town; Chapter 2's base.\nAmbrosia — the industrial heartland.\nMount Kalaga National Park — forests and lookouts in the north."
+    },
+    {
+      "id": "l2",
+      "category": "Leonida",
+      "title": "How big is the map?",
+      "body": "Rockstar says Leonida is roughly twice the size of GTA V's map and about three times Red Dead Redemption 2's. It has not published an official area — any square-mile figure you see is a fan estimate."
+    },
+    {
+      "id": "l3",
+      "category": "Leonida",
+      "title": "Radio, podcasts & headphones",
+      "body": "Six stations Rockstar named before launch: Cocoteo FM (modern Latin), Back Country Radio (country), AfroBank FM (African music incl. amapiano), The Chamber 106.6 ('80s metal), Flash FM (pop — back from the original Vice City) and Dirty South Classics (Southern rap). There are more, including classic rock and talk radio.\n\nNew for the series: on-demand podcasts, and headphones so you can listen on foot."
+    },
+    {
+      "id": "o1",
+      "category": "Online & PC",
+      "title": "Is there GTA 6 Online?",
+      "body": "Not yet. GTA VI is single-player only, and Rockstar hasn't announced an online mode — no name, no date. Twitch's CEO said in September that multiplayer is expected next year (2027). The current GTA Online keeps running.\n\nVice Guide's Crew board opens the day it does.",
+      "speculative": true
+    },
+    {
+      "id": "o2",
+      "category": "Online & PC",
+      "title": "When is GTA 6 coming to PC?",
+      "body": "No date. Rockstar hasn't announced a PC version. GamesBeat reported that Rockstar is aiming for early 2027, but that's unconfirmed.",
+      "speculative": true
+    },
+    {
+      "id": "a1",
+      "category": "About",
+      "title": "What is Vice Guide?",
+      "body": "An unofficial fan-made guide to GTA VI: tips, cheats, 100% checklists, money and story guidance, and news. Not affiliated with, endorsed by, or connected to Rockstar Games or Take-Two Interactive. Facts are checked against several published guides; anything unconfirmed is labeled."
+    }
+  ]
+}
