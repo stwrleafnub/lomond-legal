@@ -5,7 +5,7 @@ title: Privacy Policy
 # Privacy Policy — Vice Guide
 
 **Effective date: August 20, 2026**
-**Last updated: August 20, 2026**
+**Last updated: November 26, 2026**
 
 Vice Guide (the "App") is published by **Lomond Co LLC**, a Utah limited liability
 company ("Lomond Co," "we," "us," or "our").
@@ -28,8 +28,9 @@ Inc., or any of their subsidiaries or affiliates.**
   cross-context behavioral advertising.
 - The App contains **no third-party advertising SDKs, no analytics SDKs, and no
   affiliate or purchase links**.
-- All content ships inside the App. **The current version makes no network requests
-  at all** — there is no server for it to talk to.
+- Content ships inside the App, and each time you open it the App also downloads the
+  latest guide and news content from a file we host on GitHub Pages. **That download
+  sends nothing about you** — see Section 2.3.
 - The App stores nothing on your device between sessions.
 
 The sections below explain this in detail, and describe what will change if and when
@@ -60,16 +61,20 @@ update this section before that happens.
 
 ### 2.3 Information collected automatically
 
-Nothing. All of the App's content — countdown, news, wiki, trailers, and map — is
-bundled inside the App at build time. **The current version does not contact any
-server of ours, because we do not operate one.**
+**Content updates.** When you open the App, it downloads the latest guide and news
+content as a single file from GitHub Pages, so new information appears without an
+app-store release. This is a plain download: the App sends nothing about you and
+nothing you do in the App, and it uses no identifiers or cookies.
 
-We plan to move content to a hosted endpoint so that news can be updated without an
-app-store release. When that ships, the request will carry the technical information
-any ordinary internet request carries — your device's IP address, the time of the
-request, and a standard user-agent string — handled by the hosting provider as routine
-server logs. We would not use it to identify you or build a profile. We will update
-this section before that change goes live.
+As with any website, GitHub receives the technical information any ordinary internet
+request carries — your device's IP address, the time of the request, and a standard
+user-agent string — to deliver the file, and may keep it in routine server logs under
+the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+**We do not receive, see, or store that information**, and we do not use it to
+identify you or build a profile. If the download fails, the App uses the content built
+into it.
+
+Apart from this download, the App collects nothing automatically.
 
 ### 2.4 Information we do not collect
 
@@ -184,9 +189,9 @@ in Section 11 and we will delete it promptly.
 ## 7. Security
 
 We take reasonable technical and organizational measures appropriate to the very
-limited data involved. Because the current version stores nothing on your device and
-transmits nothing to us, there is effectively no personal data of yours to attack. Any
-future content or update service will be served over encrypted HTTPS connections.
+limited data involved. Because the App stores nothing on your device and sends
+nothing about you to us, there is effectively no personal data of yours to attack.
+Content updates are downloaded over encrypted HTTPS connections.
 
 No method of transmission or storage is perfectly secure, and we cannot guarantee
 absolute security.
@@ -197,9 +202,8 @@ absolute security.
 
 - **On-device data** — none exists in the current version. Any added later would be
   retained until you delete it in the App or uninstall the App.
-- **Server logs** — none exist in the current version, because the App contacts no
-  server of ours. Any created later would be retained by the hosting provider for a
-  short period (typically no more than 90 days) for security and reliability.
+- **Server logs** — we operate no server and keep no logs. GitHub, which hosts the
+  content file, may keep routine request logs under its own privacy statement.
 - **Support email** is retained only as long as needed to resolve your inquiry and for
   a reasonable period afterward for recordkeeping, then deleted.
 
@@ -227,9 +231,10 @@ and will not discriminate against you for making a request. If you are in the EU
 UK, you also have the right to lodge a complaint with your local supervisory
 authority.
 
-**Where the GDPR applies**, the current version involves no processing of your
-personal data. For the future services described in Sections 2.3 and 5, our legal
-basis would be our legitimate interest in operating and securing the App and, for push
+**Where the GDPR applies**, the only processing is GitHub's handling of your IP
+address to deliver the content file (Section 2.3); our legal basis is our legitimate
+interest in keeping the App's content current. For the future services described in
+Section 5, our legal basis would be our legitimate interest in operating and securing the App and, for push
 notifications, your consent (which you may withdraw at any time).
 
 ---
